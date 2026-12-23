@@ -2,11 +2,16 @@
 
 📍 Los Angeles, CA
 
-I'm Kevin. I'm the founder of [KnitKnot](https://knitknot.ai), an AI-native revenue enablement platform that auto-generates branded buyer rooms with AI chat, content guardrails, and buyer session tracking. Recently, I was an AI Engineer at [Drata](https://drata.com) where I joined through the Harmonize acquisition. Previously, I was an Open Source Community Engineer at [Prefect](https://prefect.io), and co-author of [Fugue](https://github.com/fugue-project/fugue). I've spent 10 years building data infrastructure and AI systems, and I've spoken at PyCon and SciPy and created distributed computing courses for O'Reilly.
+I'm Kevin, a Staff Data Scientist at [Engine](https://engine.com). Previously, I was the first AI engineer at [Drata](https://drata.com), joining through the Harmonize acquisition. I also work part-time with [Finosu](https://www.finosu.com) on AI-powered loan servicing. In 2026, I co-founded KnitKnot, building AI-powered sales and marketing tools for B2B companies.
 
-  - 🔗 [knitknot.ai](https://knitknot.ai)
-  - 💼 [LinkedIn](https://linkedin.com/in/kvnkho)
+I've spent ten years across data science, data engineering, ML engineering, and AI, with a focus on building reliable production systems. I co-authored [Fugue](https://github.com/fugue-project/fugue) and was an Open Source Community Engineer at [Prefect](https://prefect.io). I've spoken at PyCon, PyData, and SciPy and created courses for O'Reilly.
 
+📚 **Books I Reviewed**
+
+* [LLM Evaluation and Alignment, The Foundational Ideas](https://www.manning.com/books/llm-evaluation-and-alignment-the-foundational-ideas) (Manning) — Technical editor, early access
+* [Apache Iceberg: The Definitive Guide](https://www.oreilly.com/library/view/apache-iceberg-the/9781098148614/) (O'Reilly) — Technical reviewer
+* [Scaling Python with Dask](https://www.oreilly.com/library/view/scaling-python-with/9781098119867/) (O'Reilly) — Technical reviewer
+* [Build a Reproducible and Maintainable Data Science Project](https://khuyentran1401.github.io/reproducible-data-science/) (Khuyen Tran) — Technical feedback
 
 :mailbox_with_no_mail:&nbsp;&nbsp;&nbsp;&nbsp;**Contact me!**
 
