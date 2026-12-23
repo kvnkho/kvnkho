@@ -2,7 +2,7 @@
 
 📍 Los Angeles, CA
 
-I'm Kevin, a Staff Data Scientist at [Engine](https://engine.com). Previously, I was the first AI engineer at [Drata](https://drata.com), joining through the Harmonize acquisition. I also work part-time with [Finosu](https://www.finosu.com) on AI-powered loan servicing.
+I'm Kevin, a Staff Data Scientist at [Engine](https://engine.com). Previously, I was the first AI engineer at [Drata](https://drata.com), joining through the Harmonize acquisition. I also work part-time with [Finosu](https://www.finosu.com) on AI-powered loan servicing. In 2026, I co-founded KnitKnot, building AI-powered sales and marketing tools for B2B companies.
 
 I've spent ten years across data science, data engineering, ML engineering, and AI, with a focus on building reliable production systems. I co-authored [Fugue](https://github.com/fugue-project/fugue) and was an Open Source Community Engineer at [Prefect](https://prefect.io). I've spoken at PyCon, PyData, and SciPy and created courses for O'Reilly.
 
